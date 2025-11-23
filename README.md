@@ -1,61 +1,69 @@
-# Welcome to your OnSpace project
+AI-Powered Job Recommendation System
 
-## How can I edit this code?
+This project is an AI-driven job recommendation platform designed to match users with suitable job roles based on their skills, career interests, education, and experience. The system uses advanced machine learning and prompt-engineering techniques to generate personalized job suggestions.
 
-There are several ways of editing your application.
+🚀 Features
 
-**Use OnSpace**
+AI-based job recommendations using OpenAI API
 
-Simply visit the [OnSpace Project]() and start prompting.
+User profile management (skills, interests, qualification, etc.)
 
-Changes made via OnSpace will be committed automatically to this repo.
+Job detail view with AI-generated insights
 
-**Use your preferred IDE**
+Modern UI built with OneSpace + React
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in OnSpace.
+Secure API handling
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+🛠️ Tech Stack
 
-Follow these steps:
+Frontend: React, TypeScript, OneSpace
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Backend: Node.js (OneSpace server functions)
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Database: Supabase
 
-# Step 3: Install the necessary dependencies.
-npm i
+AI Engine: OpenAI GPT models
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Version Control: Git & GitHub
+
+📂 Project Structure
+src/
+ ├── lib/
+ │    ├── profile-service.ts
+ │    └── job-service.ts
+ ├── pages/
+ │    ├── SignupPage.tsx
+ │    ├── ProfilePage.tsx
+ │    └── JobDetailPage.tsx
+ ├── components/
+ │    └── UI components
+
+⚙️ Setup Instructions
+1. Clone the repository
+git clone https://github.com/<your-username>/<your-repo-name>.git
+
+2. Install dependencies
+npm install
+
+3. Add environment variables
+
+Create a .env file:
+
+OPENAI_API_KEY=your_key_here
+SUPABASE_URL=your_project_url
+SUPABASE_ANON_KEY=your_anon_key
+
+4. Start the development server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+🧠 How Recommendations Work
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+User enters their profile details
 
-**Use GitHub Codespaces**
+Data is validated and sent to the backend
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+The OpenAI model processes the profile
 
-## What technologies are used for this project?
+AI generates job roles that match the user
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [OnSpace]() and click on Share -> Publish.
+Recommendations are displayed in the UI
